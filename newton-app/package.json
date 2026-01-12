@@ -1,0 +1,29 @@
+{
+  "name": "newton",
+  "version": "1.0.0",
+  "description": "Newton - Enterprise Application Portal with WebView2",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "build:win": "pkg . --targets node18-win-x64 --output dist/Newton.exe",
+    "build": "npm run build:win"
+  },
+  "pkg": {
+    "scripts": "src/**/*.js",
+    "assets": [
+      "assets/**/*"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "dist"
+  },
+  "author": "Nikhil Thomas",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "webview-nodejs": "^0.2.1"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
